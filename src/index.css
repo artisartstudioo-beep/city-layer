@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: cupcake --default, bumblebee;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  background: #f7efff;
+}
